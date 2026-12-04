@@ -12,6 +12,7 @@
 ## 👋 About Me
 
 - 🎓 순천향대학교 컴퓨터소프트웨어공학과 3학년, 핀테크 랩(Fintech Lab) 학부연구생입니다.
+- 🏫 2026년 12월부터 SeSAC 영등포 AI 핀테크 서비스 기획자 양성과정 3기에서 서비스 기획을 배웁니다(2027.03까지, 420시간).
 - 📝 스테이블코인 발행사의 **동결 절차**를 주제로 논문을 써서 한국디지털산업학회 2026 추계학술대회 구두 발표 논문으로 채택됐습니다(1저자, 2026.12). 동결 절차를 코드로 어디까지 강제할 수 있는지를 네 가지 방식으로 구현해 비교했고, 무고한 이용자를 위한 유예 기간은 어떻게 두는 게 맞는지를 이어서 보고 있습니다.
 - 🔐 관심 분야: 스마트 컨트랙트 보안, 영지식 증명, 스테이블코인·RWA 토큰화
 - 🧪 공부하는 방식: 규칙을 컨트랙트로 옮겨 보고, **처음 만든 버전이 어디서 깨지는지**를 테스트로 남깁니다.
@@ -66,7 +67,7 @@
 
 <br/>
 
-I'm a third-year Computer Software Engineering student at Soonchunhyang University and an undergraduate research student in the Fintech Lab.
+I'm a third-year Computer Software Engineering student at Soonchunhyang University and an undergraduate research student in the Fintech Lab. From December 2026 to March 2027 I'm also taking a 420-hour fintech service planning course at SeSAC Yeongdeungpo.
 
 I wrote a paper on stablecoin issuers' freeze procedures and it was accepted for an oral presentation at the Korean Society of Digital Industry 2026 Fall Conference as first author (Dec 2026). It implements four freeze procedures and compares what each one stops and how much gas it costs. Next I'm looking at how to set a grace period that protects innocent holders.
 
