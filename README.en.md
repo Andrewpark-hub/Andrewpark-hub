@@ -29,7 +29,7 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Backend & Ledger** | `Java` `Kotlin` `Spring Boot` `PostgreSQL` `Redis` `Kafka` `Docker` |
+| **Backend & Ledger** | `Java` `Spring Boot` `PostgreSQL` `Redis` `Kafka` `Docker` |
 | **Blockchain & ZK** | `Solidity` `Foundry` `OpenZeppelin` `EIP-712` `Circom` `snarkjs` `Slither` |
 | **Appchain & Web3** | `Go` `Cosmos SDK` `web3j` `ethers.js` `Node.js` `Python` `Hyperledger Indy` |
 
