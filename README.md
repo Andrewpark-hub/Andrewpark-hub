@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://jungunpark.com">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/%EC%A0%95%EC%96%B8-%EB%B0%95-975ab1323/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jungun-park-975ab1323/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:parkjungun1102@naver.com">Email</a>
 </p>
 
